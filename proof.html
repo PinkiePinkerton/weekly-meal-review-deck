@@ -398,9 +398,10 @@
     }
     .action-btns-row {
         display: flex;
-        gap: 12px;
+        flex-wrap: wrap;
+        gap: 10px;
         width: 100%;
-        max-width: 800px;
+        max-width: 900px;
     }
     .save-btn {
         background: #334155;
@@ -431,6 +432,24 @@
     .approve-btn:active {
         background: #15803d;
         transform: scale(0.99);
+    }
+    .print-btn {
+        background: #0284c7;
+        color: #ffffff;
+        border: 1px solid #38bdf8;
+        padding: 12px 18px;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: 700;
+        cursor: pointer;
+        white-space: nowrap;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .print-btn:hover {
+        background: #0369a1;
     }
     .action-subtext {
         font-size: 12px;
@@ -956,8 +975,9 @@
 <!-- Bottom Action Bar -->
 <div class="action-bar">
     <div class="action-btns-row">
-        <button class="save-btn" onclick="savePlanChanges(false)">💾 Save Changes</button>
+        <button class="save-btn" onclick="savePlanChanges(true)">💾 Save Changes</button>
         <button class="approve-btn" onclick="submitApproval()">✓ Approve & Send to Fry's</button>
+        <a href="weekly_meal_plan.html" target="_blank" class="print-btn" onclick="savePlanChanges(false)">🖨️ Print This Schedule</a>
     </div>
     <div class="action-subtext" id="action-summary">
         All 9 meal slots active • Tap any checkbox above to select groceries to buy
