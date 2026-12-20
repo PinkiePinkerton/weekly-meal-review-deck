@@ -58,11 +58,28 @@
   },
   {
     "day": "Thursday",
+    "slot": "Lunch",
+    "entree": "Soup / Chili",
+    "veggie": "Side salad",
+    "fruit": "Apples",
+    "thaw_prep": "Thaw spiral ham",
+    "ingredients": [
+      "Ground beef",
+      "Kidney beans",
+      "Canned tomatoes",
+      "Chili powder",
+      "Greens",
+      "Apples"
+    ],
+    "lymric": "Leftovers or nuggets"
+  },
+  {
+    "day": "Thursday",
     "slot": "Dinner",
     "entree": "Sandwiches",
     "veggie": "Slaw & green beans",
     "fruit": "Apples",
-    "thaw_prep": "",
+    "thaw_prep": "Thaw spiral ham",
     "ingredients": [
       "Deli turkey",
       "Deli ham",
@@ -78,10 +95,10 @@
   },
   {
     "day": "Friday",
-    "slot": "Dinner",
+    "slot": "Lunch",
     "entree": "Pizza (Frozen thin crust)",
     "veggie": "Wedge salad",
-    "fruit": "Strawberries & swerve",
+    "fruit": "Apples",
     "thaw_prep": "Thaw beef x3, Thaw ribs",
     "ingredients": [
       "Thin crust frozen pizza",
@@ -89,10 +106,25 @@
       "Bacon bits",
       "Avocados",
       "Tomato",
+      "Apples"
+    ],
+    "lymric": "Pizza"
+  },
+  {
+    "day": "Friday",
+    "slot": "Dinner",
+    "entree": "Spiral ham",
+    "veggie": "Slaw & baked beans",
+    "fruit": "Strawberries & swerve",
+    "thaw_prep": "Thaw beef x3, Thaw ribs",
+    "ingredients": [
+      "Spiral ham",
+      "Slaw mix",
+      "Baked beans",
       "Strawberries",
       "Swerve"
     ],
-    "lymric": "Pizza"
+    "lymric": "Leftovers or nuggets"
   },
   {
     "day": "Saturday",

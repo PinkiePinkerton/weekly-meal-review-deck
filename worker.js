@@ -148,7 +148,7 @@ function renderFridgeSheetHtml(plan, weekLabel) {
         text-align: left;
         border: 1px solid #1e293b;
     }
-    table.plan-table td { border: 1px solid #cbd5e1; padding: 3px 5px; vertical-align: top; }
+    table.plan-table td { border: 1px solid #cbd5e1; padding: ${plan.length > 9 ? "2px 5px" : "3px 5px"}; vertical-align: top; }
     .day-cell { width: 10%; background: #f1f5f9; text-align: center; }
     .day-name { font-size: 14px; font-weight: 800; color: #0f172a; }
     .slot-badge {
