@@ -1,11 +1,26 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "weekly-meal-review-deck",
+  "main": "worker.js",
   "compatibility_date": "2026-11-10",
   "observability": {
     "enabled": true
   },
   "assets": {
-    "directory": "."
-  }
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/current_plan.json",
+      "/approved_items.json",
+      "/weekly_meal_plan.html",
+      "/save-plan",
+      "/approve"
+    ]
+  },
+  "kv_namespaces": [
+    {
+      "binding": "MEAL_PLANNER_KV",
+      "id": "3d0921d0e28046bf933721993b0e6ab7"
+    }
+  ]
 }
