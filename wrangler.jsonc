@@ -9,13 +9,7 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
-    "run_worker_first": [
-      "/current_plan.json",
-      "/approved_items.json",
-      "/weekly_meal_plan.html",
-      "/save-plan",
-      "/approve"
-    ]
+    "run_worker_first": true
   },
   "kv_namespaces": [
     {

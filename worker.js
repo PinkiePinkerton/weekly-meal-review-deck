@@ -302,7 +302,10 @@ export default {
       return jsonResponse({ items: [], plan: [], target_monday: meta.target_monday });
     }
 
-    if (request.method === "GET" && url.pathname === "/weekly_meal_plan.html") {
+    if (
+      request.method === "GET" &&
+      (url.pathname === "/weekly_meal_plan.html" || url.pathname === "/weekly_meal_plan")
+    ) {
       const saved = await env.MEAL_PLANNER_KV.get(planKey);
       if (saved) {
         try {
